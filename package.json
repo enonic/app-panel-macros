@@ -5,7 +5,7 @@
     "@enonic-types/lib-asset": "^2.1.0",
     "@enonic-types/lib-portal": "^8.1.4",
     "@swc/core": "^1.16.32",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "tsup": "^8.5.1",
     "typescript": "^5.9.3"
   },
